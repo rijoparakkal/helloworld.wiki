@@ -87,3 +87,4 @@ sed -i "s/@DOCKER_ENV@/$DOCKER_ENV/g" td-agent-bit-$SERVER_MODE.conf
 mv td-agent-bit-$SERVER_MODE.conf td-agent-bit.conf
 
 ```
+* Check and verify that the logs are coming fine in Kibana (https://kibana.dev.binaryfountain.com/)
